@@ -94,4 +94,6 @@ Screenshots of the application will be added here.
 
 ## 📄 Documentation
 
-Project specifications and requirements are documented in the project documentation.
+The project specifications and functional requirements are available here:
+
+- [Lost & Found – Project Specification (Cahier des charges)](Cahier_des_charges_Lost_and_Found.docx)
